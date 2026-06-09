@@ -1,6 +1,6 @@
 ---
 name: security-v1
-description: Build production-grade secure chat applications using Supabase, Next.js, TypeScript, Anthropic, WebRTC, and end-to-end encryption. Covers Supabase RLS, secrets management, rate limiting, authentication, authorization, prompt injection protection, AI security, database security, file upload protection, deployment hardening, and production security best practices. Use whenever creating, modifying, deploying, or reviewing any part of the chat application.
+description: Production-grade security skill for developers vibe coding chat applications with Claude Code. Covers Supabase RLS, authentication, rate limiting, AI/LLM security, prompt injection protection, secure uploads, database hardening, E2EE messaging, and deployment checks to prevent common vulnerabilities before launch.
 ---
 
 # Build Secure Production-Grade Chat Applications
